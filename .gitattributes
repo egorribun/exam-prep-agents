@@ -1,0 +1,9 @@
+* text=auto eol=lf
+
+*.png binary
+*.jpg binary
+*.gguf binary
+
+uv.lock linguist-generated=true
+
+reports/** linguist-documentation

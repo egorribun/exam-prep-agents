@@ -1,0 +1,54 @@
+# Курс и темы лекций, по которым готовимся к экзамену.
+# Формат: id (латиница, уникальный), title, description (ключевые понятия через запятую).
+name: "LLM и мультиагентные системы"
+days_left: 7
+hours_per_day: 3
+
+topics:
+  - id: transformers
+    title: "Архитектура трансформера"
+    description: >-
+      механизм self-attention, multi-head attention, позиционное кодирование,
+      encoder и decoder, residual-связи и layer normalization, сложность O(n²) по длине контекста
+
+  - id: tokenization
+    title: "Токенизация и эмбеддинги"
+    description: >-
+      BPE и SentencePiece, словарь и OOV, влияние токенизации на стоимость и качество,
+      векторные представления текста, косинусная близость
+
+  - id: prompting
+    title: "Промпт-инжиниринг"
+    description: >-
+      zero-shot и few-shot, chain-of-thought, системный промпт, структурированный вывод JSON Schema,
+      температура и top-p, prompt injection
+
+  - id: rag
+    title: "Retrieval-Augmented Generation (RAG)"
+    description: >-
+      чанкинг документов, индексация, retriever и generator, гибридный поиск BM25 + векторы,
+      reranking, оценка качества RAG, галлюцинации
+
+  - id: vector_db
+    title: "Векторные базы данных"
+    description: >-
+      ANN-поиск, HNSW, метрики близости, фильтрация по payload, Qdrant коллекции и точки,
+      квантизация векторов, компромисс скорость и точность
+
+  - id: agents
+    title: "LLM-агенты и инструменты"
+    description: >-
+      цикл ReAct, function calling и tool use, память агента краткосрочная и долгосрочная,
+      планирование, обработка ошибок инструментов, MCP
+
+  - id: multi_agent
+    title: "Мультиагентные системы и LangGraph"
+    description: >-
+      роли агентов, оркестратор и супервизор, граф состояний, условные переходы, циклы и защита
+      от зацикливания, human-in-the-loop, чекпойнты
+
+  - id: evaluation
+    title: "Оценка и безопасность LLM-систем"
+    description: >-
+      LLM-as-a-judge, метрики faithfulness и relevance, бенчмарки, red teaming, jailbreak,
+      guardrails, мониторинг и трассировка в продакшене
