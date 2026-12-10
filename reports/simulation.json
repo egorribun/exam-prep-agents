@@ -1,0 +1,562 @@
+{
+  "model": "qwen/qwen3.5-9b",
+  "course": "LLM и мультиагентные системы",
+  "runs_planned": 3,
+  "runs_per_level": {
+    "weak": 3,
+    "medium": 3,
+    "strong": 3
+  },
+  "failed": [],
+  "summary": {
+    "weak": {
+      "passed_first_try": {
+        "mean": 1.67,
+        "min": 0.0,
+        "max": 3.0
+      },
+      "passed_after_explanation": {
+        "mean": 3.0,
+        "min": 1.0,
+        "max": 4.0
+      },
+      "needs_review_first_pass": {
+        "mean": 3.33,
+        "min": 1.0,
+        "max": 5.0
+      },
+      "replans": {
+        "mean": 1.0,
+        "min": 0.0,
+        "max": 2.0
+      },
+      "review_sessions": {
+        "mean": 2.0,
+        "min": 0.0,
+        "max": 4.0
+      },
+      "needs_review_final": {
+        "mean": 2.33,
+        "min": 1.0,
+        "max": 4.0
+      },
+      "explanations": {
+        "mean": 11.67,
+        "min": 6.0,
+        "max": 16.0
+      },
+      "total_attempts": {
+        "mean": 17.33,
+        "min": 13.0,
+        "max": 20.0
+      },
+      "avg_first_score": {
+        "mean": 2.42,
+        "min": 1.5,
+        "max": 3.0
+      },
+      "avg_ticket_score": {
+        "mean": 2.53,
+        "min": 1.8,
+        "max": 3.8
+      },
+      "grade": {
+        "mean": 2.0,
+        "min": 2.0,
+        "max": 2.0
+      },
+      "llm_calls": {
+        "mean": 68.67,
+        "min": 52.0,
+        "max": 80.0
+      }
+    },
+    "medium": {
+      "passed_first_try": {
+        "mean": 7.33,
+        "min": 7.0,
+        "max": 8.0
+      },
+      "passed_after_explanation": {
+        "mean": 0.67,
+        "min": 0.0,
+        "max": 1.0
+      },
+      "needs_review_first_pass": {
+        "mean": 0.0,
+        "min": 0.0,
+        "max": 0.0
+      },
+      "replans": {
+        "mean": 0.0,
+        "min": 0.0,
+        "max": 0.0
+      },
+      "review_sessions": {
+        "mean": 0.0,
+        "min": 0.0,
+        "max": 0.0
+      },
+      "needs_review_final": {
+        "mean": 0.0,
+        "min": 0.0,
+        "max": 0.0
+      },
+      "explanations": {
+        "mean": 0.67,
+        "min": 0.0,
+        "max": 1.0
+      },
+      "total_attempts": {
+        "mean": 8.67,
+        "min": 8.0,
+        "max": 9.0
+      },
+      "avg_first_score": {
+        "mean": 6.63,
+        "min": 6.0,
+        "max": 7.5
+      },
+      "avg_ticket_score": {
+        "mean": 6.4,
+        "min": 5.6,
+        "max": 7.0
+      },
+      "grade": {
+        "mean": 3.33,
+        "min": 3.0,
+        "max": 4.0
+      },
+      "llm_calls": {
+        "mean": 38.33,
+        "min": 37.0,
+        "max": 39.0
+      }
+    },
+    "strong": {
+      "passed_first_try": {
+        "mean": 8.0,
+        "min": 8.0,
+        "max": 8.0
+      },
+      "passed_after_explanation": {
+        "mean": 0.0,
+        "min": 0.0,
+        "max": 0.0
+      },
+      "needs_review_first_pass": {
+        "mean": 0.0,
+        "min": 0.0,
+        "max": 0.0
+      },
+      "replans": {
+        "mean": 0.0,
+        "min": 0.0,
+        "max": 0.0
+      },
+      "review_sessions": {
+        "mean": 0.0,
+        "min": 0.0,
+        "max": 0.0
+      },
+      "needs_review_final": {
+        "mean": 0.0,
+        "min": 0.0,
+        "max": 0.0
+      },
+      "explanations": {
+        "mean": 0.0,
+        "min": 0.0,
+        "max": 0.0
+      },
+      "total_attempts": {
+        "mean": 8.0,
+        "min": 8.0,
+        "max": 8.0
+      },
+      "avg_first_score": {
+        "mean": 7.92,
+        "min": 7.75,
+        "max": 8.12
+      },
+      "avg_ticket_score": {
+        "mean": 8.2,
+        "min": 8.0,
+        "max": 8.4
+      },
+      "grade": {
+        "mean": 4.0,
+        "min": 4.0,
+        "max": 4.0
+      },
+      "llm_calls": {
+        "mean": 35.33,
+        "min": 35.0,
+        "max": 36.0
+      }
+    }
+  },
+  "robustness": {
+    "avg_first_score": {
+      "held": 3,
+      "compared": 3
+    },
+    "avg_ticket_score": {
+      "held": 3,
+      "compared": 3
+    },
+    "grade": {
+      "held": 2,
+      "compared": 3
+    }
+  },
+  "scenarios": [
+    {
+      "run": 1,
+      "level": "weak",
+      "level_label": "слабый",
+      "topics": 8,
+      "passed_first_try": 3,
+      "passed_after_explanation": 4,
+      "needs_review_first_pass": 1,
+      "needs_review_final": 1,
+      "explanations": 6,
+      "replans": 0,
+      "revision_notes": [],
+      "review_sessions": 0,
+      "total_attempts": 13,
+      "avg_first_score": 3.0,
+      "avg_ticket_score": 3.8,
+      "grade": 2,
+      "grade_label": "неудовлетворительно",
+      "llm_calls": 52,
+      "llm_tokens": 45572,
+      "first_scores_by_topic": {
+        "transformers": 1,
+        "rag": 3,
+        "agents": 4,
+        "evaluation": 6,
+        "tokenization": 2,
+        "prompting": 2,
+        "vector_db": 4,
+        "multi_agent": 2
+      },
+      "ticket_scores": [
+        2,
+        2,
+        4,
+        8,
+        3
+      ]
+    },
+    {
+      "run": 1,
+      "level": "medium",
+      "level_label": "средний",
+      "topics": 8,
+      "passed_first_try": 8,
+      "passed_after_explanation": 0,
+      "needs_review_first_pass": 0,
+      "needs_review_final": 0,
+      "explanations": 0,
+      "replans": 0,
+      "revision_notes": [],
+      "review_sessions": 0,
+      "total_attempts": 8,
+      "avg_first_score": 7.5,
+      "avg_ticket_score": 5.6,
+      "grade": 3,
+      "grade_label": "удовлетворительно",
+      "llm_calls": 37,
+      "llm_tokens": 34435,
+      "first_scores_by_topic": {
+        "transformers": 9,
+        "rag": 6,
+        "vector_db": 8,
+        "agents": 8,
+        "evaluation": 8,
+        "tokenization": 6,
+        "prompting": 9,
+        "multi_agent": 6
+      },
+      "ticket_scores": [
+        8,
+        7,
+        3,
+        5,
+        5
+      ]
+    },
+    {
+      "run": 1,
+      "level": "strong",
+      "level_label": "сильный",
+      "topics": 8,
+      "passed_first_try": 8,
+      "passed_after_explanation": 0,
+      "needs_review_first_pass": 0,
+      "needs_review_final": 0,
+      "explanations": 0,
+      "replans": 0,
+      "revision_notes": [],
+      "review_sessions": 0,
+      "total_attempts": 8,
+      "avg_first_score": 8.12,
+      "avg_ticket_score": 8.0,
+      "grade": 4,
+      "grade_label": "хорошо",
+      "llm_calls": 36,
+      "llm_tokens": 36636,
+      "first_scores_by_topic": {
+        "transformers": 9,
+        "agents": 8,
+        "tokenization": 8,
+        "prompting": 9,
+        "rag": 8,
+        "vector_db": 7,
+        "multi_agent": 8,
+        "evaluation": 8
+      },
+      "ticket_scores": [
+        9,
+        9,
+        6,
+        8,
+        8
+      ]
+    },
+    {
+      "run": 2,
+      "level": "weak",
+      "level_label": "слабый",
+      "topics": 8,
+      "passed_first_try": 2,
+      "passed_after_explanation": 1,
+      "needs_review_first_pass": 5,
+      "needs_review_final": 2,
+      "explanations": 13,
+      "replans": 2,
+      "revision_notes": [
+        "План пересмотрен с добавлением блоков повторения для двух пропущенных тем. Распределение часов (6+6+2=14) учитывает ограниченное время: основной упор сделан на устранение конкретных пробелов в понимании архитектуры (проекции Q/K/V, компоненты RAG) и преимуществах параллелизма. Блок 'general' необходим для консолидации материала перед сдачей.",
+        "План пересмотрен в связи с пропуском двух тем. Добавлено 1 час на повторение (0.6 ч по токенизации, 0.4 ч по промптам). Акцент сделан на устранении конкретных пробелов: технические детали BPE против WordPiece и практическое применение системных промптов с параметром temperature."
+      ],
+      "review_sessions": 4,
+      "total_attempts": 19,
+      "avg_first_score": 2.75,
+      "avg_ticket_score": 2.0,
+      "grade": 2,
+      "grade_label": "неудовлетворительно",
+      "llm_calls": 74,
+      "llm_tokens": 67195,
+      "first_scores_by_topic": {
+        "transformers": 1,
+        "rag": 2,
+        "agents": 2,
+        "evaluation": 4,
+        "tokenization": 2,
+        "prompting": 3,
+        "vector_db": 6,
+        "multi_agent": 2
+      },
+      "ticket_scores": [
+        2,
+        2,
+        2,
+        2,
+        2
+      ]
+    },
+    {
+      "run": 2,
+      "level": "medium",
+      "level_label": "средний",
+      "topics": 8,
+      "passed_first_try": 7,
+      "passed_after_explanation": 1,
+      "needs_review_first_pass": 0,
+      "needs_review_final": 0,
+      "explanations": 1,
+      "replans": 0,
+      "revision_notes": [],
+      "review_sessions": 0,
+      "total_attempts": 9,
+      "avg_first_score": 6.38,
+      "avg_ticket_score": 6.6,
+      "grade": 3,
+      "grade_label": "удовлетворительно",
+      "llm_calls": 39,
+      "llm_tokens": 34675,
+      "first_scores_by_topic": {
+        "transformers": 8,
+        "rag": 6,
+        "vector_db": 7,
+        "agents": 8,
+        "tokenization": 6,
+        "prompting": 6,
+        "multi_agent": 3,
+        "evaluation": 7
+      },
+      "ticket_scores": [
+        6,
+        7,
+        7,
+        6,
+        7
+      ]
+    },
+    {
+      "run": 2,
+      "level": "strong",
+      "level_label": "сильный",
+      "topics": 8,
+      "passed_first_try": 8,
+      "passed_after_explanation": 0,
+      "needs_review_first_pass": 0,
+      "needs_review_final": 0,
+      "explanations": 0,
+      "replans": 0,
+      "revision_notes": [],
+      "review_sessions": 0,
+      "total_attempts": 8,
+      "avg_first_score": 7.75,
+      "avg_ticket_score": 8.4,
+      "grade": 4,
+      "grade_label": "хорошо",
+      "llm_calls": 35,
+      "llm_tokens": 33006,
+      "first_scores_by_topic": {
+        "transformers": 7,
+        "prompting": 9,
+        "rag": 8,
+        "agents": 8,
+        "evaluation": 7,
+        "tokenization": 6,
+        "vector_db": 8,
+        "multi_agent": 9
+      },
+      "ticket_scores": [
+        9,
+        9,
+        9,
+        9,
+        6
+      ]
+    },
+    {
+      "run": 3,
+      "level": "weak",
+      "level_label": "слабый",
+      "topics": 8,
+      "passed_first_try": 0,
+      "passed_after_explanation": 4,
+      "needs_review_first_pass": 4,
+      "needs_review_final": 4,
+      "explanations": 16,
+      "replans": 1,
+      "revision_notes": [
+        "План пересмотрен в экстренном порядке: добавлены 8 часов интенсивного повторения по двум пропущенным темам. Акцент сделан на архитектурных деталях HNSW и механизмах управления состоянием/маршрутизацией в LangGraph, так как именно эти аспекты были упущены при сдаче экзамена. Оставшееся время (0 часов) не позволяет добавить новые темы, поэтому фокус исключительно на устранении пробелов."
+      ],
+      "review_sessions": 2,
+      "total_attempts": 20,
+      "avg_first_score": 1.5,
+      "avg_ticket_score": 1.8,
+      "grade": 2,
+      "grade_label": "неудовлетворительно",
+      "llm_calls": 80,
+      "llm_tokens": 73852,
+      "first_scores_by_topic": {
+        "transformers": 1,
+        "rag": 2,
+        "agents": 0,
+        "evaluation": 3,
+        "tokenization": 2,
+        "prompting": 3,
+        "vector_db": 1,
+        "multi_agent": 0
+      },
+      "ticket_scores": [
+        2,
+        2,
+        1,
+        2,
+        2
+      ]
+    },
+    {
+      "run": 3,
+      "level": "medium",
+      "level_label": "средний",
+      "topics": 8,
+      "passed_first_try": 7,
+      "passed_after_explanation": 1,
+      "needs_review_first_pass": 0,
+      "needs_review_final": 0,
+      "explanations": 1,
+      "replans": 0,
+      "revision_notes": [],
+      "review_sessions": 0,
+      "total_attempts": 9,
+      "avg_first_score": 6.0,
+      "avg_ticket_score": 7.0,
+      "grade": 4,
+      "grade_label": "хорошо",
+      "llm_calls": 39,
+      "llm_tokens": 35106,
+      "first_scores_by_topic": {
+        "transformers": 6,
+        "rag": 7,
+        "agents": 6,
+        "evaluation": 9,
+        "tokenization": 2,
+        "prompting": 6,
+        "vector_db": 4,
+        "multi_agent": 8
+      },
+      "ticket_scores": [
+        4,
+        9,
+        8,
+        8,
+        6
+      ]
+    },
+    {
+      "run": 3,
+      "level": "strong",
+      "level_label": "сильный",
+      "topics": 8,
+      "passed_first_try": 8,
+      "passed_after_explanation": 0,
+      "needs_review_first_pass": 0,
+      "needs_review_final": 0,
+      "explanations": 0,
+      "replans": 0,
+      "revision_notes": [],
+      "review_sessions": 0,
+      "total_attempts": 8,
+      "avg_first_score": 7.88,
+      "avg_ticket_score": 8.2,
+      "grade": 4,
+      "grade_label": "хорошо",
+      "llm_calls": 35,
+      "llm_tokens": 32848,
+      "first_scores_by_topic": {
+        "transformers": 9,
+        "rag": 9,
+        "agents": 7,
+        "evaluation": 7,
+        "tokenization": 8,
+        "prompting": 8,
+        "vector_db": 9,
+        "multi_agent": 6
+      },
+      "ticket_scores": [
+        9,
+        9,
+        8,
+        8,
+        7
+      ]
+    }
+  ]
+}
