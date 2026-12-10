@@ -1,0 +1,43 @@
+---
+config:
+  flowchart:
+    curve: linear
+---
+graph TD;
+	__start__([<p>__start__</p>]):::first
+	planner(planner)
+	next_topic(next_topic)
+	questioner(questioner)
+	examiner_ask(examiner_ask)
+	answer(answer)
+	examiner_grade(examiner_grade)
+	explainer(explainer)
+	close_topic(close_topic)
+	replan(replan)
+	build_ticket(build_ticket)
+	ticket_answer(ticket_answer)
+	ticket_grade(ticket_grade)
+	finalize(finalize)
+	__end__([<p>__end__</p>]):::last
+	__start__ --> planner;
+	answer --> examiner_grade;
+	build_ticket --> ticket_answer;
+	close_topic -.-> next_topic;
+	close_topic -.-> replan;
+	examiner_ask --> answer;
+	examiner_grade -.-> close_topic;
+	examiner_grade -.-> explainer;
+	explainer -.-> close_topic;
+	explainer -.-> questioner;
+	next_topic -.-> build_ticket;
+	next_topic -.-> questioner;
+	planner --> next_topic;
+	questioner --> examiner_ask;
+	replan --> next_topic;
+	ticket_answer --> ticket_grade;
+	ticket_grade -.-> finalize;
+	ticket_grade -.-> ticket_answer;
+	finalize --> __end__;
+	classDef default fill:#f2f0ff,line-height:1.2
+	classDef first fill-opacity:0
+	classDef last fill:#bfb6fc
